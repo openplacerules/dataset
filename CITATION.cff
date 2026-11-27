@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: If you use this dataset, please cite it using the metadata from this file.
+type: dataset
+title: OpenPlaceRules registry snapshot
+version: "2026-11-27"
+date-released: 2026-11-27
+abstract: >-
+  Dated snapshot of the OpenPlaceRules registry: sourced, machine-readable
+  place rules for camera glasses, recording, AI capture, robots and drones.
+  393 entries in 38 jurisdictions (data generated 2026-11-25T17:47:45+0000).
+  Every entry is reported from a public source and is unverified by the owner
+  of the place unless marked otherwise. Information only, not legal advice.
+  An omitted activity is unspecified and is never “allowed”.
+authors:
+  - name: The OpenPlaceRules contributors
+license: ODbL-1.0
+keywords:
+  - place rules
+  - camera glasses
+  - photography
+  - recording
+  - drones
+  - robots
+  - open data
+  - geospatial
+url: "https://openplacerules.org"
+repository-code: "https://github.com/openplacerules/dataset"

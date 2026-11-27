@@ -1,0 +1,41 @@
+{
+  "title": "OpenPlaceRules registry snapshot",
+  "upload_type": "dataset",
+  "access_right": "open",
+  "license": "odbl-1.0",
+  "language": "eng",
+  "creators": [
+    {
+      "name": "OpenPlaceRules contributors",
+      "affiliation": "OpenPlaceRules"
+    }
+  ],
+  "keywords": [
+    "place rules",
+    "camera glasses",
+    "photography",
+    "recording",
+    "drones",
+    "robots",
+    "open data",
+    "geospatial"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://openplacerules.org",
+      "relation": "isSupplementTo",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://openplacerules.org/data/stats.json",
+      "relation": "isDocumentedBy",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://github.com/openplacerules/openplacerules.github.io",
+      "relation": "isDerivedFrom",
+      "resource_type": "software"
+    }
+  ],
+  "description": "<p>Dated snapshot of the OpenPlaceRules registry: sourced, machine-readable place rules for camera glasses, recording, AI capture, robots and drones.</p><p>This snapshot was packaged on 2026-11-27. The underlying data were generated at 2026-11-25T17:47:45+0000 (393 entries, 38 jurisdictions, 365 official sources, 0 owner-verified).</p><p><strong>This dataset is information only, not legal advice.</strong> Every entry is reported from a public source and is unverified by the owner of the place unless marked otherwise. An omitted activity is unspecified and is never “allowed”. Check the linked source before relying on an entry.</p><p>Licence: Open Database License 1.0 (ODbL). Please credit “OpenPlaceRules” and keep the source links on each entry. Live statistics: <a href=\"https://openplacerules.org/data/stats.json\">https://openplacerules.org/data/stats.json</a>. Project: <a href=\"https://openplacerules.org\">https://openplacerules.org</a>.</p>"
+}
