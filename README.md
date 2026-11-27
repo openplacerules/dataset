@@ -58,4 +58,4 @@ This archival copy is identical to the [v2026-11-27](https://github.com/openplac
 
 ## Corrections
 
-To correct an entry or claim a place, use the links on that place’s page at <https://openplacerules.org> or open an issue in the [site repository](https://github.com/openplacerules/openplacerules.github.io).
+To correct an entry or claim a place, use the links on that place’s page at <https://openplacerules.org>, open an issue in the [site repository](https://github.com/openplacerules/openplacerules.github.io), or visit [Contribute](https://openplacerules.org/contribute/) and [Discussions](https://github.com/openplacerules/openplacerules.github.io/discussions). See [CONTRIBUTING.md](CONTRIBUTING.md).
