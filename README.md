@@ -1,5 +1,7 @@
 # OpenPlaceRules registry snapshot (2026-11-27)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24586418.svg)](https://doi.org/10.5281/zenodo.24586418)
+
 Dated, citable copy of the [OpenPlaceRules](https://openplacerules.org) registry: sourced, machine-readable place rules for camera glasses, recording, AI capture, robots and drones.
 
 **This dataset is information only, not legal advice.**
@@ -28,7 +30,7 @@ Live figures, which may move on after this snapshot: <https://openplacerules.org
 - `stats.json` — the counts above, frozen at the data-generated time
 - `ATTRIBUTION.md` — OpenStreetMap and source-link credit
 - `LICENSE` — Open Database License 1.0
-- `CITATION.cff` and `.zenodo.json` — citation and Zenodo metadata (a DOI is minted once the Zenodo GitHub integration is connected)
+- `CITATION.cff` and `.zenodo.json` — citation and Zenodo metadata. DOI: [10.5281/zenodo.24586418](https://doi.org/10.5281/zenodo.24586418)
 
 Canonical live data: <https://openplacerules.org/data/seed.json> · CSV: <https://openplacerules.org/data/places.csv> · spec: <https://openplacerules.org/spec.html>
 
@@ -50,9 +52,9 @@ Activity values, when present, are `prohibited`, `restricted` or `allowed`. An e
 
 ## How to cite
 
-OpenPlaceRules (2026). OpenPlaceRules registry snapshot (2026-11-27). <https://github.com/openplacerules/dataset>. Data available under ODbL-1.0.
+OpenPlaceRules (2026). OpenPlaceRules registry snapshot (2026-11-27). Zenodo. https://doi.org/10.5281/zenodo.24586418. Data available under ODbL-1.0.
 
-A DOI will be added here and on the [press page](https://openplacerules.org/press/) once the repository is connected to Zenodo.
+This archival copy is identical to the [v2026-11-27](https://github.com/openplacerules/dataset/releases/tag/v2026-11-27) snapshot and was published as [v2026-11-27.1](https://github.com/openplacerules/dataset/releases/tag/v2026-11-27.1) so Zenodo could mint the DOI. The concept DOI, which always resolves to the latest version, is https://doi.org/10.5281/zenodo.24586417. Also listed on the [press page](https://openplacerules.org/press/).
 
 ## Corrections
 

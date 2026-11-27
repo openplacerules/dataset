@@ -4,6 +4,14 @@ type: dataset
 title: OpenPlaceRules registry snapshot
 version: "2026-11-27"
 date-released: 2026-11-27
+doi: 10.5281/zenodo.24586418
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24586418
+    description: The version-specific DOI for this snapshot
+  - type: doi
+    value: 10.5281/zenodo.24586417
+    description: The concept DOI, which always resolves to the latest version
 abstract: >-
   Dated snapshot of the OpenPlaceRules registry: sourced, machine-readable
   place rules for camera glasses, recording, AI capture, robots and drones.
@@ -25,3 +33,4 @@ keywords:
   - geospatial
 url: "https://openplacerules.org"
 repository-code: "https://github.com/openplacerules/dataset"
+repository-artifact: "https://doi.org/10.5281/zenodo.24586418"
