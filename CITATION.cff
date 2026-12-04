@@ -1,7 +1,11 @@
 cff-version: 1.2.0
-message: If you use this dataset, please cite it using the metadata from this file.
+message: >-
+  This file cites the dated 2026-11-27 archival snapshot (DOI below).
+  For the current export in this repository, cite OpenPlaceRules contributors,
+  OpenPlaceRules registry, https://github.com/openplacerules/dataset and
+  https://openplacerules.org (ODbL-1.0). Informational, not legal advice.
 type: dataset
-title: OpenPlaceRules registry snapshot
+title: OpenPlaceRules registry snapshot (2026-11-27)
 version: "2026-11-27"
 date-released: 2026-11-27
 doi: 10.5281/zenodo.24586418

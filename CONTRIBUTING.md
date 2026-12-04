@@ -1,6 +1,6 @@
 # Contributing
 
-This repository is a dated, citable snapshot of the OpenPlaceRules registry. It is not the place to submit new entries.
+This repository is a public export of the OpenPlaceRules registry, kept in step with the live site. It is not the place to submit new entries.
 
 To add, correct or discuss a rule, or to claim a place, use the live site and the main repository:
 

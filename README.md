@@ -1,38 +1,49 @@
-# OpenPlaceRules registry snapshot (2026-11-27)
+# OpenPlaceRules registry
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24586418.svg)](https://doi.org/10.5281/zenodo.24586418)
 
-Dated, citable copy of the [OpenPlaceRules](https://openplacerules.org) registry: sourced, machine-readable place rules for camera glasses, recording, AI capture, robots and drones.
+Sourced, machine-readable place rules for camera glasses, recording, AI capture, robots and drones, from the [OpenPlaceRules](https://openplacerules.org) registry.
 
-**This dataset is information only, not legal advice.**
+**This dataset is informational, not legal advice or permission.** Every entry is reported from a public source and is unverified by the owner of the place unless marked otherwise. An omitted activity is unspecified and is never “allowed”. Unknown does not mean allowed. Local law and the signs on site still apply. Check the linked source before relying on an entry.
 
-Every entry is reported from a public source and is unverified by the owner of the place unless marked otherwise. An omitted activity is unspecified and is never “allowed”. Check the linked source before relying on an entry.
+The files in this repository are kept in step with the live registry. For a dated, citable archival copy, use the [2026-11-27 snapshot](https://doi.org/10.5281/zenodo.24586418) (393 entries in 38 jurisdictions).
 
-## Snapshot contents
+## Current counts
+
+Figures below are from the registry export in this repository (`stats.json`). They will move as the live registry is updated.
 
 | Figure | Value |
 | --- | --- |
-| Entries | 393 |
-| Jurisdictions | 38 |
-| Official sources | 365 |
+| Entries | 467 |
+| Jurisdictions | 45 |
+| Official sources | 461 |
 | Owner-verified | 0 |
-| Data generated | 2026-11-25T17:47:45+0000 |
-| Snapshot packaged | 2026-11-27 |
+| Data generated | 2026-11-30T05:27:43+0000 |
 
-Of 95 entries that state a camera-glasses rule, 77 say they are not permitted, 16 say they are restricted, and 2 say they are permitted. 142 entries report that drones are not permitted.
+Of 114 entries that state a camera-glasses rule, 95 say they are not permitted and 19 say they are restricted. 160 entries report that drones are not permitted, 57 that they are restricted, and 1 that they are permitted.
 
-Live figures, which may move on after this snapshot: <https://openplacerules.org/data/stats.json>
+Live figures, which may move on after this export: <https://openplacerules.org/data/stats.json>
 
-### Files
+## Files and formats
 
-- `seed.json` — the full published registry (entries, sources, coordinates and simplified boundary polygons)
+- `seed.json` — the full published registry (entries, sources, coordinates, simplified boundary polygons, and, where known, a chain’s listed sites)
 - `places.csv` — one row per place, with the five activity columns, coordinates, status and source URL
 - `stats.json` — the counts above, frozen at the data-generated time
-- `ATTRIBUTION.md` — OpenStreetMap and source-link credit
+- `ATTRIBUTION.md` — OpenStreetMap, official site-list and source-link credit
 - `LICENSE` — Open Database License 1.0
-- `CITATION.cff` and `.zenodo.json` — citation and Zenodo metadata. DOI: [10.5281/zenodo.24586418](https://doi.org/10.5281/zenodo.24586418)
+- `CITATION.cff` and `.zenodo.json` — citation metadata for the dated 2026-11-27 archival snapshot. DOI: [10.5281/zenodo.24586418](https://doi.org/10.5281/zenodo.24586418)
 
 Canonical live data: <https://openplacerules.org/data/seed.json> · CSV: <https://openplacerules.org/data/places.csv> · spec: <https://openplacerules.org/spec.html>
+
+### API
+
+A versioned, CORS-enabled static JSON API describes the same registry:
+
+- Index: <https://openplacerules.org/api/v1/index.json>
+- OpenAPI description: <https://openplacerules.org/api/v1/openapi.json>
+- Developer notes (near tiles, chains and operators, status values): <https://openplacerules.org/developers/>
+
+There is no query string, no authentication and no rate limit beyond the host’s.
 
 ## Licence
 
@@ -42,7 +53,7 @@ The registry database is licensed under [ODbL-1.0](https://opendatacommons.org/l
 2. Keep the source links on each entry.
 3. Share any adapted database under ODbL-1.0 (or a compatible licence) as the ODbL requires.
 
-Boundary polygons and geocoded points are derived from OpenStreetMap (© OpenStreetMap contributors, ODbL). See `ATTRIBUTION.md`. The OpenPlaceRules specification is separately licensed CC-BY-4.0; project code is MIT. Those licences are not part of this snapshot.
+Boundary polygons, geocoded points and some site outlines are derived from OpenStreetMap (© OpenStreetMap contributors, ODbL). Court and tribunal locations from GOV.UK Find a Court or Tribunal contain public sector information licensed under the Open Government Licence v3.0. See `ATTRIBUTION.md`. The OpenPlaceRules specification is separately licensed CC-BY-4.0; project code is MIT. Those licences are not part of this dataset.
 
 ## Columns in `places.csv`
 
@@ -52,9 +63,15 @@ Activity values, when present, are `prohibited`, `restricted` or `allowed`. An e
 
 ## How to cite
 
+For the current export in this repository:
+
+OpenPlaceRules contributors. OpenPlaceRules registry. <https://github.com/openplacerules/dataset>. Live site: <https://openplacerules.org>. Data available under ODbL-1.0. Informational, not legal advice.
+
+For the dated archival snapshot (393 entries, packaged 2026-11-27):
+
 OpenPlaceRules (2026). OpenPlaceRules registry snapshot (2026-11-27). Zenodo. https://doi.org/10.5281/zenodo.24586418. Data available under ODbL-1.0.
 
-This archival copy is identical to the [v2026-11-27](https://github.com/openplacerules/dataset/releases/tag/v2026-11-27) snapshot and was published as [v2026-11-27.1](https://github.com/openplacerules/dataset/releases/tag/v2026-11-27.1) so Zenodo could mint the DOI. The concept DOI, which always resolves to the latest version, is https://doi.org/10.5281/zenodo.24586417. Also listed on the [press page](https://openplacerules.org/press/).
+That archival copy is identical to the [v2026-11-27](https://github.com/openplacerules/dataset/releases/tag/v2026-11-27) snapshot and was published as [v2026-11-27.1](https://github.com/openplacerules/dataset/releases/tag/v2026-11-27.1) so Zenodo could mint the DOI. The concept DOI, which always resolves to the latest *archived* version, is https://doi.org/10.5281/zenodo.24586417. Also listed on the [press page](https://openplacerules.org/press/) and in [Awesome Public Datasets](https://github.com/awesomedata/awesome-public-datasets).
 
 ## Corrections
 
