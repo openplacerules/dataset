@@ -1,18 +1,18 @@
 {
-  "generated": "2026-11-30T05:27:43+0000",
-  "entries": 467,
+  "generated": "2026-12-06T14:00:23+0000",
+  "entries": 636,
   "jurisdictions": 45,
   "owner_verified": 0,
-  "official_sources": 461,
+  "official_sources": 629,
   "by_activity": {
     "camera_glasses": {
-      "prohibited": 95,
-      "restricted": 19,
+      "prohibited": 102,
+      "restricted": 33,
       "allowed": 0
     },
     "recording": {
-      "prohibited": 42,
-      "restricted": 200,
+      "prohibited": 45,
+      "restricted": 227,
       "allowed": 0
     },
     "ai_capture": {
@@ -26,19 +26,19 @@
       "allowed": 0
     },
     "drones": {
-      "prohibited": 160,
-      "restricted": 57,
+      "prohibited": 295,
+      "restricted": 75,
       "allowed": 1
     }
   },
   "by_jurisdiction": {
-    "US": 159,
+    "US": 191,
+    "GB": 152,
+    "AU": 48,
     "NL": 44,
-    "GB": 42,
     "JP": 32,
     "TH": 28,
-    "AU": 23,
-    "DE": 13,
+    "DE": 15,
     "KR": 12,
     "HK": 11,
     "IT": 11,
