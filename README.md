@@ -45,6 +45,30 @@ A versioned, CORS-enabled static JSON API describes the same registry:
 
 There is no query string, no authentication and no rate limit beyond the host’s.
 
+## Quick start
+
+Everything below runs against the files in this repository, or the live site. It needs `git`, `jq` and Python 3 (standard library only).
+
+```bash
+git clone --depth 1 https://github.com/openplacerules/dataset.git && cd dataset
+
+# Every place where a source says drones are not permitted (name, country, source link)
+jq -r '.entries[] | select(.rules.drones == "prohibited") | [.name, .country, .source.url] | @tsv' seed.json | head -5
+```
+
+```python
+import json
+entries = json.load(open("seed.json"))["entries"]
+glasses = [e for e in entries if e["rules"].get("camera_glasses") == "prohibited" and e["status"] == "in_force"]
+print(len(glasses), "in-force entries say camera glasses are not permitted")
+for e in glasses[:3]:
+    print(e["name"], "|", e["source"]["url"], "| source read", e["retrieved"])
+```
+
+Each entry carries `retrieved`, the day its public source was last read. An activity that is missing from `rules` is unspecified, never allowed, and entries with `status` other than `in_force` (for example `proposed`) should not be shown as binding.
+
+To ask "what are the rules at this point?" without handling geometry yourself, use the [static API, MCP server and tested snippets](https://openplacerules.org/integrations/) or see [real examples](https://openplacerules.org/examples/).
+
 ## Licence
 
 The registry database is licensed under [ODbL-1.0](https://opendatacommons.org/licenses/odbl/1-0/). You may copy, distribute and adapt it provided you:
