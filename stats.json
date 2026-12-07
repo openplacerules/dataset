@@ -1,18 +1,18 @@
 {
-  "generated": "2026-12-07T13:00:11+0000",
-  "entries": 685,
-  "jurisdictions": 45,
+  "generated": "2026-12-07T13:19:16+0000",
+  "entries": 716,
+  "jurisdictions": 47,
   "owner_verified": 0,
-  "official_sources": 678,
+  "official_sources": 709,
   "by_activity": {
     "camera_glasses": {
-      "prohibited": 133,
+      "prohibited": 134,
       "restricted": 36,
       "allowed": 0
     },
     "recording": {
-      "prohibited": 55,
-      "restricted": 245,
+      "prohibited": 66,
+      "restricted": 263,
       "allowed": 0
     },
     "ai_capture": {
@@ -26,41 +26,42 @@
       "allowed": 0
     },
     "drones": {
-      "prohibited": 305,
-      "restricted": 81,
+      "prohibited": 312,
+      "restricted": 83,
       "allowed": 1
     }
   },
   "by_jurisdiction": {
-    "US": 212,
-    "GB": 154,
-    "NL": 55,
+    "US": 223,
+    "GB": 157,
+    "NL": 58,
     "AU": 53,
     "JP": 32,
     "TH": 28,
-    "DE": 17,
+    "DE": 19,
     "KR": 12,
+    "CA": 11,
+    "FR": 11,
     "HK": 11,
     "IT": 11,
-    "CA": 10,
     "SG": 10,
-    "FR": 9,
-    "ES": 8,
-    "AT": 5,
+    "ES": 9,
+    "AT": 6,
+    "CH": 5,
+    "IE": 5,
     "NZ": 5,
     "ZA": 5,
-    "IE": 4,
-    "CH": 3,
+    "BE": 3,
     "CN": 3,
     "DK": 3,
     "NO": 3,
     "TW": 3,
     "AE": 2,
-    "BE": 2,
     "FI": 2,
     "IN": 2,
     "MX": 2,
     "PL": 2,
+    "SE": 2,
     "VA": 2,
     "BR": 1,
     "CZ": 1,
@@ -70,12 +71,13 @@
     "ID": 1,
     "JO": 1,
     "KH": 1,
+    "LU": 1,
+    "MA": 1,
     "MO": 1,
     "MY": 1,
     "PE": 1,
     "PK": 1,
     "PT": 1,
-    "QA": 1,
-    "SE": 1
+    "QA": 1
   }
 }

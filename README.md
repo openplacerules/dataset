@@ -14,13 +14,13 @@ Figures below are from the registry export in this repository (`stats.json`). Th
 
 | Figure | Value |
 | --- | --- |
-| Entries | 685 |
-| Jurisdictions | 45 |
-| Official sources | 678 |
+| Entries | 716 |
+| Jurisdictions | 47 |
+| Official sources | 709 |
 | Owner-verified | 0 |
-| Data generated | 2026-12-07T13:00:11+0000 |
+| Data generated | 2026-12-07T13:19:16+0000 |
 
-Of 169 entries that state a camera-glasses rule, 133 say they are not permitted and 36 say they are restricted. 305 entries report that drones are not permitted, 81 that they are restricted, and 1 that they are permitted.
+Of 170 entries that state a camera-glasses rule, 134 say they are not permitted and 36 say they are restricted. 312 entries report that drones are not permitted, 83 that they are restricted, and 1 that they are permitted.
 
 Live figures, which may move on after this export: <https://openplacerules.org/data/stats.json>
 
