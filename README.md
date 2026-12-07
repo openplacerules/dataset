@@ -67,7 +67,7 @@ for e in glasses[:3]:
 
 Each entry carries `retrieved`, the day its public source was last read. An activity that is missing from `rules` is unspecified, never allowed, and entries with `status` other than `in_force` (for example `proposed`) should not be shown as binding.
 
-To ask "what are the rules at this point?" without handling geometry yourself, use the [static API, MCP server and tested snippets](https://openplacerules.org/integrations/) or see [real examples](https://openplacerules.org/examples/).
+To ask "what are the rules at this point?" without handling geometry yourself, use the [static API, MCP server and tested snippets](https://openplacerules.org/integrations/) or see [real examples](https://openplacerules.org/examples/). An answer of `unknown` never means allowed: since API 1.4.0 every unknown from those clients carries a machine-readable `reason` (`tile_not_listed`, `lookup_error` or `no_matching_rule`), see [When the answer is unknown](https://openplacerules.org/developers/#unknown).
 
 ## Licence
 
