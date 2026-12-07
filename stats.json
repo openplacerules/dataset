@@ -1,18 +1,18 @@
 {
-  "generated": "2026-12-07T13:19:16+0000",
+  "generated": "2026-12-07T13:39:14+0000",
   "entries": 716,
   "jurisdictions": 47,
   "owner_verified": 0,
   "official_sources": 709,
   "by_activity": {
     "camera_glasses": {
-      "prohibited": 134,
-      "restricted": 36,
+      "prohibited": 130,
+      "restricted": 41,
       "allowed": 0
     },
     "recording": {
-      "prohibited": 66,
-      "restricted": 263,
+      "prohibited": 62,
+      "restricted": 267,
       "allowed": 0
     },
     "ai_capture": {
